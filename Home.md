@@ -104,4 +104,42 @@ We will check if email has ever been breached by using havibeenpwned Transform a
 
 ![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/2fc1bd19-c3eb-45a7-bbf5-121f627a01d0)
 
+Now, let’s run both the transforms.
 
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/c91ba795-7893-42b4-9651-401535d68d26)
+
+## **Discover Email Addresses from an Organization** 
+
+Either add the company domain to our blank canvas or utilize the “Company Stalker” machine, which offers an easy way to scrape a large amount of data to begin capturing an organization’s email addresses. 
+
+To start a machine, click on the Machines tab at the top of the Maltego window. Then click the Run Machine icon and select the machine you want to run. 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/1827a6eb-2daa-467b-a25a-dba3cc0e9d77)
+
+Select the company Stalker and click “Next”.
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/84722feb-3661-45d9-bb5d-04219b23dbf8)
+
+Enter the Domain name you want to find the email addresses from. Click Finish.
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/6575a5d9-067f-432a-aba4-ec0ef1bedc2d)
+
+Select all the mail addresses and run haveibeenpwned Trasnform 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/7dd0b979-0dff-4899-8405-886fcdd0950e)
+
+The result has given the output for breached email addresses and Pastebin URLs.
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/a6f69bf6-4b4b-4d14-b7f3-ebb34c4e010e)
+
+`Pastebin URLs`
+
+So, that’s how you conduct basic OSINT research using Maltego. It is a powerful and intuitive platform for information gathering which parses through open-source information. You can also add manual links to the tree graph and create an execution strategy. 
+
+We will cover more OSINT frameworks in the upcoming blogs. Also, refer to our blog post – [Introduction to OSINT](https://redfoxsec.com/blog/introduction-to-osint/). 
+
+By partnering with Redfox Security, you’ll get the best security and technical skills required to execute an effective and thorough penetration test. Our offensive security experts have years of experience assisting organizations in protecting their digital assets through [penetration testing services](https://redfoxsec.com/services/). To schedule a call with one of our technical specialists, call 1-800-917-0850 now.
+
+Redfox Security is a diverse network of expert security consultants with a global mindset and a collaborative culture. With a combination of data-driven, research-based, and manual testing methodologies, we proudly deliver robust security solutions.
+
+“Join us on our journey of growth and development by signing up for our comprehensive [courses](https://training.redfoxsec.com/), if you want to excel in the field of cybersecurity.”
