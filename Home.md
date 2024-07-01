@@ -62,5 +62,41 @@ Double-click the domain icon and enter the name of the domain you want to invest
 
 Right-click on the domain icon to bring up the Run Transforms box. We’ll choose Run All Transforms by clicking the tiny fast-forward arrows next to it, but you could capsulize your search by scrolling through the palette and fine-tuning it. 
 
-![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/7f200dba-c854-4e83-8d53-afd7ed93d437)
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/0c1d439e-d1d3-4ba0-9a60-7269a64866e2)
+
+Right-click and select “Run Transform” and you will notice the graph network structure.
+
+Note: On the left side of the graph panel there are different options available to pick according to one’s choice.
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/36eb6b81-3666-4e81-a73a-799275fb3c08)
+
+As you can see in the image below, a plethora of information gets displayed, such as DNS servers, related sites, related emails, email servers, and even more detailed connections such as names associated with emails and phone numbers.
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/42ac3b39-8047-489f-b54c-a94d1e1ab4cf)
+
+Let’s take a closer look at the profile of employee; “John Doe”. Right-click on John’s icon and run All Transforms. 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/b6a7fc87-4cbd-4a37-a61c-c7145e89cb22)
+
+When the transforms are finished, it generates a new graph with all of John‘s associated links.
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/c8769776-d4c7-4866-b701-c31c915903e5)
+
+We can find his Flickr account as well as some other accounts which may uncover more OSINT possibilities for further investigation. 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/f8ac8f86-e852-4d15-bf53-d6630add2fce)
+
+### **How to Use Maltego to Run Email Addresses?** 
+
+Create a new graph. 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/94fb10a4-1f49-4c6e-85a2-19bfcc8eb7a2)
+
+From the Entity palette look for Email Address and drag and drop it into an empty page. 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/f21df30e-b03a-4762-b89b-259851c58ee2)
+
+Double-click the icon and change the email address that we found in graph 1 result, to verify that the email is valid we can run IPQS Tag Transform. 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/00f3d76f-b2ab-43f2-b9b6-5e3f2c950b63)
 
