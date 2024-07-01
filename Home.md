@@ -100,3 +100,8 @@ Double-click the icon and change the email address that we found in graph 1 resu
 
 ![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/00f3d76f-b2ab-43f2-b9b6-5e3f2c950b63)
 
+We will check if email has ever been breached by using havibeenpwned Transform and by getting all paste featuring email address 
+
+![image](https://github.com/Redfox-Secuirty/OSINT-with-Maltego/assets/173128884/2fc1bd19-c3eb-45a7-bbf5-121f627a01d0)
+
+
